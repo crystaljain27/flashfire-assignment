@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Chrome Extension Specifics
+# (Exclude generated artifacts if any, but our icons are part of the project)
+
+# Temporary files
+*.log
+tmp/

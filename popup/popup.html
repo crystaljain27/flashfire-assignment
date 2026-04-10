@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Web Form Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <div class="logo-section">
+        <img src="../icons/icon48.png" alt="Logo" class="logo">
+        <h1>Form Assistant</h1>
+      </div>
+      <button id="scan-btn" class="primary-btn">Scan Page</button>
+    </header>
+
+    <main id="content">
+      <div id="welcome-view" class="view">
+        <div class="hero-card">
+          <p>Ready to simplify your form filling? Click "Scan Page" to detect fields on the current webpage.</p>
+        </div>
+      </div>
+
+      <div id="results-view" class="view hidden">
+        <section class="summary">
+          <div class="summary-pill">
+            <span id="total-count">0</span>
+            <label>Fields Detected</label>
+          </div>
+          <div id="category-chips" class="chips">
+            <!-- Chips will be injected here -->
+          </div>
+        </section>
+
+        <section class="field-list" id="field-list">
+          <!-- Fields will be injected here -->
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>Assisted form filling made easy.</p>
+    </footer>
+  </div>
+
+  <template id="field-item-template">
+    <div class="field-item">
+      <div class="field-info">
+        <div class="field-header">
+          <span class="field-label">Label Name</span>
+          <span class="field-category">Category</span>
+        </div>
+        <div class="field-suggestion">
+          <p class="suggestion-text">Suggested: <span>Value</span></p>
+        </div>
+      </div>
+      <button class="apply-btn">Apply</button>
+    </div>
+  </template>
+
+  <script src="popup.js"></script>
+</body>
+</html>
